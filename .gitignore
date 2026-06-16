@@ -1,0 +1,7 @@
+node_modules/
+.pnpm-debug.log
+dist/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
